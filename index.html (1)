@@ -1,0 +1,17 @@
+# Install dependencies
+pip install playwright
+playwright install chromium
+
+# Save the script as kleinanzeigen_warmer.py
+
+# Run it (headless by default)
+python kleinanzeigen_warmer.py
+
+# Run with visible browser (for debugging)
+python kleinanzeigen_warmer.py --visible
+
+# Run 3 cycles for stronger cookie warming
+python kleinanzeigen_warmer.py --cycles 3
+
+# Reject cookies instead
+python kleinanzeigen_warmer.py --cookie-action reject
